@@ -1,0 +1,22 @@
+{
+  "name": "Mihai High IQ Counters",
+  "short_name": "Babylon Counters",
+  "description": "Babylon siege counter database with shared battle history and counter recommendations",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#10121a",
+  "theme_color": "#121522",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
